@@ -1,0 +1,6 @@
+{
+  "name": "ResData - Computational Research Tool",
+  "description": "A specialized research platform for socio-computational analysis, featuring automated Facebook data extraction and structural text analysis tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

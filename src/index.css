@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@300;400;500&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-academic-primary: #f2f2f2;
+  --color-academic-secondary: #a0a0a0;
+  --color-academic-accent: #c5a059;
+  --color-academic-bg: #0a0a0a;
+  --color-academic-surface: #111111;
+  --color-academic-border: #222222;
+  --color-academic-muted: #666666;
+}
+
+@layer base {
+  body {
+    @apply bg-academic-bg text-[#e0e0e0] font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-academic-primary;
+  }
+}
+
+.glass-nav {
+  @apply sticky top-0 z-50 backdrop-blur-md bg-academic-bg/80 border-b border-academic-border;
+}
+
+.section-label {
+  @apply text-[10px] uppercase tracking-[0.3em] font-mono text-academic-accent mb-4 block font-semibold;
+}
+
+.border-grid {
+  @apply border border-academic-border hover:border-academic-accent transition-colors duration-300;
+}
